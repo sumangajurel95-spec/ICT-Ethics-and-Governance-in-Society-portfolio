@@ -19,7 +19,10 @@
 
 ---
 
-## Artefact 1: What Is Artificial Intelligence? (YouTube Video)
+## Artefact 1: What Is Artificial Intelligence? 
+<img width="3520" height="1980" alt="IMG_4729 (1)" src="https://github.com/user-attachments/assets/10941d7d-9efd-48d5-a0a4-efe8e6523863" />
+<img width="3520" height="1980" alt="IMG_4728 (1)" src="https://github.com/user-attachments/assets/a60732f2-2b08-439c-adf2-1e01f53cc8ca" />
+
 
 ### Summary
 
@@ -69,12 +72,14 @@ The most valuable lesson I learned from the workshop was that Artificial Intelli
 
 ## Workshop Attendance
 
-**Insert your workshop selfie here.**
+<img width="4896" height="3672" alt="IMG_4727" src="https://github.com/user-attachments/assets/4b14913e-6eb4-4648-bf7d-63177f3e229f" />
 
-> Upload your workshop selfie to your GitHub repository and display it below.
+
+
+
 
 ```
-![Workshop Selfie](workshop-selfie.jpg)
+
 ```
 
 ---
